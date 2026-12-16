@@ -2,6 +2,8 @@
 
 A polished, responsive product landing page for a fictional focus and wellbeing app.
 
+![Luma landing page preview](assets/luma-preview.png)
+
 ## Highlights
 
 - Semantic, accessible HTML
